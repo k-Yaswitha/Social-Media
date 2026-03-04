@@ -1,0 +1,47 @@
+.border {
+    width: 300px;
+    height: auto;
+    border: 1px solid rgb(195, 195, 225);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 40px;
+    background-color: #e1306c;
+}
+
+.image {
+    width: 80px;
+    height: 80px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: block;
+    margin: 30px auto 10px auto;
+}
+
+
+.division {
+    padding: 20px;
+    text-align: center;
+}
+
+
+h1 {
+    color: white;
+    margin-bottom: 0px;
+}
+
+p {
+    text-align: justify;
+    color: white;
+    font-size: 14px;
+}
+
+.button {
+    background-color: white;
+    color: #e1306c;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;   
+    margin-top: 15px;
+}
